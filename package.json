@@ -1,0 +1,11 @@
+{
+  "name": "openai-proxy",
+  "version": "1.0.0",
+  "description": "Configurable OpenAI-compatible reverse proxy",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
